@@ -4,9 +4,10 @@
 * creer beam.py, simple (pression uniforme sur la face sup)
 * extraction d'un resultat (deplacement de l'extremité fct du temps)
 * gestion du chargement par "charges mortes". En effet, c'est le code fluide qui va se charger de transformer (pression/cisaillt) en forces nodales.
+* chargement via 1 fonction python
 
 ### à faire
-* chargement via fonction python
+* chargement via 1 fonction python/noeud
 * boucle FSI bidon MPI pilotant les charges mortes
 
 
