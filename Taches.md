@@ -1,7 +1,3 @@
-# fsi wiki
-
-## taches
-
 ### faites
 * relire le .geo fourni par David
 * ajout d'un domaine maillé correspondant à la poutre
@@ -13,7 +9,5 @@
 * chargement via fonction python
 * boucle FSI bidon MPI pilotant les charges mortes
 
-## notes
-* le .geo est en metres
-* la poutre du test est très flexible
+
 
